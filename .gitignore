@@ -1,0 +1,4 @@
+*.class
+downloads/
+logs/
+.DS_Store
